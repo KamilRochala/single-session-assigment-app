@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aimomo Assignments</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">A</span>
+      <div>
+        <div class="brand-name">Aimomo Assignments</div>
+        <div class="brand-sub">Class files on :2137 · no login — your IP is your identity</div>
+      </div>
+    </div>
+    <div class="who" id="who">Checking your IP…</div>
+  </header>
+
+  <main class="container" id="app" hidden>
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <h2 id="tasksTitle">Task</h2>
+          <p class="muted" id="tasksHint">Files from your teacher.</p>
+        </div>
+      </div>
+      <div id="taskUpload"></div>
+      <div id="taskList"><p class="muted">Loading…</p></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <h2 id="subsTitle">Your assignment</h2>
+          <p class="muted" id="subsHint">Only you (your IP) and the teacher can see these.</p>
+        </div>
+        <button class="btn" id="zipBtn" type="button" hidden>Download ALL handed-in as ZIP</button>
+      </div>
+      <div id="subUpload"></div>
+      <div id="subList"><p class="muted">Loading…</p></div>
+    </section>
+  </main>
+
+  <p id="loading" class="loading">Loading…</p>
+  <input type="file" id="fileInput" multiple hidden>
+  <div id="toasts" aria-live="polite"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
